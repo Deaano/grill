@@ -1,0 +1,42 @@
+
+
+.hero-container{
+    height: fit-content;
+    margin-bottom: 25px;
+}
+
+.garden{
+    width: 80vw;
+    height: 100vh;
+    margin: 40px 10vw;
+}
+
+@media screen and (max-width:1050px) {
+    .garden{
+        height: 80%;
+    }
+       
+}
+
+
+
+@media screen and (max-width:870px) {
+  .garden{
+    height: 74%;
+  }
+  .hero-container{
+        height: fit-content;
+        margin-bottom: 50px;
+       }
+}
+    
+
+
+
+
+    @media screen and (max-width:450px) {
+      .garden{
+        width: 100%;
+        margin: 0 0;
+      }
+    }

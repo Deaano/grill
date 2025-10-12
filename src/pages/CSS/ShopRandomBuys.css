@@ -1,0 +1,81 @@
+
+
+
+
+.random-pile{
+    width: 60vw;
+    height: 35vw;
+    position: absolute;
+    top: 60px;
+    right:200px;
+}
+
+.randomBuys-indexsort{
+    display: flex;
+    margin: 0px 170px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.randomBuys-sort{
+    padding: 10px 20px;
+    border-radius: 40px;
+    border: 1px solid #888;
+    width: auto;
+
+
+}
+
+.randomBuys-indexsort p span{
+    font-weight: 600;
+}
+
+.randomBuys-products{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin: 20px 170px;
+    
+}
+
+.randomBuys-loadmore{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 150px auto;
+    width: 233px;
+    height: 69px;
+    border-radius: 75px;
+    background: #ededed;
+    color: #787878;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+@media screen and (max-width:680px){
+    
+    .random-banner{
+        height: 180px;
+    }
+}
+
+@media screen and (max-width:500px){
+    
+    .random-banner{
+        margin-top: 0px;
+        width: 100%;
+        height: 170px;
+    }
+}
+
+@media screen and (max-width:420px) {
+    .random-banner{
+        height: 130px;
+    }
+}
+
+@media screen and (max-width:300px){
+    
+    .random-banner{
+        height: 100px;
+    }
+}
